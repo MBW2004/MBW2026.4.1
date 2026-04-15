@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript 基础知识练习</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+        }
+        
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .section p {
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            font-family: 'Consolas', monospace;
+            overflow-x: auto;
+        }
+        
+        .result {
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+            border-left: 3px solid #4caf50;
+        }
+        
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 JavaScript 基础知识练习</h1>
+        
+        <!-- 1. 变量定义 -->
+        <div class="section">
+            <h2>📦 一、变量的定义</h2>
+            <p>JavaScript 中有三种声明变量的方式：<span class="highlight">var</span>、<span class="highlight">let</span>、<span class="highlight">const</span></p>
+            <div class="code-block" id="var-demo"></div>
+            <button onclick="demoVariables()">运行变量示例</button>
+            <div class="result" id="var-result"></div>
+        </div>
+        
+        <!-- 2. 变量类型 -->
+        <div class="section">
+            <h2>🔍 二、变量类型</h2>
+            <p>JavaScript 是动态类型语言，主要类型包括：String、Number、Boolean、Null、Undefined、Object、Array、Symbol</p>
+            <div class="code-block" id="type-demo"></div>
+            <button onclick="demoTypes()">运行类型示例</button>
+            <div class="result" id="type-result"></div>
+        </div>
+        
+        <!-- 3. 表达式 -->
+        <div class="section">
+            <h2>🧮 三、表达式</h2>
+            <p>表达式包括算术表达式、比较表达式、逻辑表达式、赋值表达式等</p>
+            <div class="code-block" id="expr-demo"></div>
+            <button onclick="demoExpressions()">运行表达式示例</button>
+            <div class="result" id="expr-result"></div>
+        </div>
+        
+        <!-- 4. 流程控制 -->
+        <div class="section">
+            <h2>🔄 四、流程控制</h2>
+            <p>包括条件语句（if/else、switch）和循环语句（for、while、do-while）</p>
+            <div class="code-block" id="control-demo"></div>
+            <button onclick="demoControl()">运行流程控制示例</button>
+            <div class="result" id="control-result"></div>
+        </div>
+        
+        <!-- 5. 函数 -->
+        <div class="section">
+            <h2>⚡ 五、函数</h2>
+            <p>函数是 JavaScript 的核心，包括函数声明、函数表达式、箭头函数等</p>
+            <div class="code-block" id="func-demo"></div>
+            <button onclick="demoFunctions()">运行函数示例</button>
+            <div class="result" id="func-result"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
